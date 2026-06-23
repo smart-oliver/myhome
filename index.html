@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>뷰티디렉터J</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Pretendard', sans-serif;
+    }
+
+    body{
+      background:#f9f7f5;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      height:100vh;
+      background:linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+      url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1400') center/cover;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:60px;
+      margin-bottom:20px;
+      letter-spacing:2px;
+    }
+
+    .hero p{
+      font-size:22px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 34px;
+      background:#ff7fa5;
+      color:white;
+      text-decoration:none;
+      border-radius:50px;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      background:#ff4f84;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .title h2{
+      font-size:38px;
+      color:#222;
+      margin-bottom:10px;
+    }
+
+    .title p{
+      color:#777;
+    }
+
+    .about{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:50px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    .about-text h3{
+      font-size:30px;
+      margin-bottom:20px;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:white;
+      padding:35px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      margin-bottom:15px;
+      color:#ff5d8f;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    footer p{
+      opacity:0.8;
+    }
+
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:42px;
+      }
+
+      .about{
+        grid-template-columns:1fr;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- 메인 -->
+  <header>
+    <div class="hero">
+      <h1>뷰티디렉터J</h1>
+      <p>
+        브랜드를 만들고, 아름다움을 기획합니다.
+      </p>
+
+      <a href="#about" class="btn">소개 보기</a>
+    </div>
+  </header>
+
+  <!-- 소개 -->
+  <section id="about">
+    <div class="title">
+      <h2>ABOUT</h2>
+      <p>Beauty Director J</p>
+    </div>
+
+    <div class="about">
+
+      <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1200" alt="beauty">
+
+      <div class="about-text">
+        <h3>뷰티 산업의 새로운 방향을 제안합니다.</h3>
+
+        <p>
+          뷰티디렉터J는 화장품 브랜드 기획, 제품 컨설팅,
+          AI 기반 뷰티 비즈니스 전략까지 다양한 영역에서
+          활동하는 뷰티 전문 디렉터입니다.
+        </p>
+
+        <br>
+
+        <p>
+          트렌드 분석부터 브랜드 런칭, 글로벌 시장 진출까지
+          실질적인 솔루션을 제공합니다.
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 서비스 -->
+  <section>
+
+    <div class="title">
+      <h2>SERVICE</h2>
+      <p>뷰티디렉터J의 주요 서비스</p>
+    </div>
+
+    <div class="services">
+
+      <div class="card">
+        <h3>브랜드 컨설팅</h3>
+        <p>
+          화장품 브랜드 기획 및 시장 분석,
+          차별화 전략 제안
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>제품 기획</h3>
+        <p>
+          스킨케어 · 헤어 · 이너뷰티 제품의
+          컨셉 및 제형 기획
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>AI 뷰티 비즈니스</h3>
+        <p>
+          AI를 활용한 콘텐츠 제작과
+          마케팅 자동화 전략 제공
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- 연락 -->
+  <section>
+
+    <div class="title">
+      <h2>CONTACT</h2>
+      <p>함께 프로젝트를 시작해보세요.</p>
+    </div>
+
+    <div style="text-align:center;">
+      <p>Email : beautydirectorj@email.com</p>
+      <p>Instagram : @beautydirectorj</p>
+      <br>
+      <a href="#" class="btn">문의하기</a>
+    </div>
+
+  </section>
+
+  <!-- 푸터 -->
+  <footer>
+    <h3>뷰티디렉터J</h3>
+    <p>
+      © 2026 Beauty Director J. All Rights Reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
